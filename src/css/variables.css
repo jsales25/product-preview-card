@@ -1,0 +1,20 @@
+/* Colors  */
+
+/* Primary */
+
+:root {
+    --price-and-cart-button: hsl(158, 36%, 37%);
+    --hover-cart-button: hsl(158, 42%, 18%);
+
+/* Neutral */
+
+    --title: hsl(212, 21%, 14%);
+    --text: hsl(228, 12%, 48%);
+    --body-bg: hsl(30, 38%, 92%);
+    --main-container-bg: hsl(0, 0%, 100%);
+
+/* Fonts */
+
+--montserrat: 'Monteserrat', sans-serif;
+--fraunces: 'Fraunces', sans-serif;
+}
